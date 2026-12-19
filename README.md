@@ -9,7 +9,8 @@ PC Optimizer is a lightweight, easy to use PowerShell tool that speeds up slow *
 
 Every change is saved in an undo journal, so you can revert it with one click. A dry run mode shows what would change before anything is touched. Safe for office use: security, antivirus, VPN, remote support and DSC token startup items are protected.
 
-![PC Optimizer Menu](/Assets/Images/menu.png)
+![PC Optimizer Menu](/Assets/Images/menu.png)<img width="1639" height="921" alt="menu" src="https://github.com/user-attachments/assets/4d3326ff-32c5-4d38-957f-1fbc6b1fe1d5" />
+
 
 ## Usage
 

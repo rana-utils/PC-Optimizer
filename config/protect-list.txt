@@ -1,0 +1,71 @@
+# ----------------------------------------------------------------------------
+#  Startup items whose name or command contains one of these words are marked
+#  "Protected" in the Startup page: they are shown but can NOT be ticked, and
+#  the Aggressive preset never touches them.   One keyword per line, any case.
+#  Lines starting with # are comments.  Add your own office-specific software.
+# ----------------------------------------------------------------------------
+
+# --- Windows security
+defender
+securityhealth
+windows security
+antivirus
+endpoint
+
+# --- common antivirus / EDR / AMC agents
+quickheal
+quick heal
+seqrite
+k7
+mcafee
+norton
+symantec
+sophos
+kaspersky
+eset
+bitdefender
+trend micro
+crowdstrike
+falcon
+cylance
+carbon black
+sentinel
+agent
+
+# --- VPN / remote support / inventory / patching
+vpn
+forticlient
+globalprotect
+anyconnect
+zscaler
+anydesk
+teamviewer
+ultraviewer
+rustdesk
+vnc
+ocs
+ocsinventory
+sccm
+ccmexec
+zabbix
+glpi
+nagios
+manageengine
+desktopcentral
+
+# --- digital signature (DSC), e-sign and biometric / attendance tools
+emsigner
+emudhra
+epass
+watchdata
+trustkey
+proxkey
+hypersecu
+dsc
+token
+biometric
+attendance
+mantra
+morpho
+startek
+aadhaar

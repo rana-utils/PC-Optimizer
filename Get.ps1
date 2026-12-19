@@ -11,8 +11,6 @@
 
     With options (any Optimizer.ps1 switch works):
         & ([scriptblock]::Create((irm https://raw.githubusercontent.com/rana-utils/PC-Optimizer/main/Get.ps1))) -Preset OfficeSafe -DryRun
-
-    BEFORE you publish: replace rana-utils below and in README.md.
 #>
 [CmdletBinding(PositionalBinding = $false)]
 param(
@@ -24,11 +22,6 @@ param(
 $ErrorActionPreference = 'Stop'
 $ProgressPreference    = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
-
-if ($Repo -like 'rana-utils*') {
-    Write-Host 'Get.ps1 is not configured yet: replace rana-utils with your GitHub user name (or pass -Repo user/repo).' -ForegroundColor Yellow
-    return
-}
 
 # ---- 1. need Administrator: relaunch this same online script elevated -------
 $id      = [Security.Principal.WindowsIdentity]::GetCurrent()
